@@ -1,0 +1,30 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Environment variables / secrets
+.env
+
+# Large trained artifacts (recommended: track via Git LFS or ship separately;
+# comment these out if you want them versioned in a small repo)
+# models/*.pkl
